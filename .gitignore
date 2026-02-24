@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+env/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+reports/
+*.xlsx
+.env
